@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Workshop Web Design</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">EventTech</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="register">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Modern Web Development Workshop</h1>
+                <p>Tingkatkan skill coding kamu dalam satu hari bersama para ahli di bidangnya.</p>
+                <a href="#register" class="btn">Daftar Sekarang</a>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <h2>Tentang Kegiatan</h2>
+            <p>Halaman ini berfungsi sebagai media informasi dan Pendaftaran untuk sebuah kegiatan konferensi teknologi, dengan menekankan pada aspek struktur semantik, estetika tampilan, dan responsivitas antarmuka</p>
+        </section>
+
+        <section id="register" class="registration">
+            <h2>Formulir Pendaftaran</h2>
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap</label>
+                    <input type="text" id="nama" name="nama" required placeholder="Masukkan nama anda">
+                </div>
+                <div class="form-group">
+                    <label for="email">Alamat Email</label>
+                    <input type="email" id="email" name="email" required placeholder="Contoh@gmail.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="kategori">Kategori Peserta</label>
+                    <select id="kategori" name="kategori" required>
+                        <option value="">-- Pilih Kategori--</option>
+                        <option value="mahasiswa">Mahasiswa</option>
+                        <option value="umum">Umum</option>
+                        <option value="profesional">Profesional</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-submit">Kirim Pendaftaran</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 EventTech Workshop</p>
+    </footer>
+</body>
+</html>
+
